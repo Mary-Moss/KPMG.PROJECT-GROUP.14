@@ -1,4 +1,4 @@
-# 01 – Tableau BI Dashboard
+# Milestone 1
 
 **Milestone:** Tableau BI Data Visualization
 **Author:** Mary Moss
