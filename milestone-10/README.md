@@ -1,4 +1,6 @@
-# Milestone 10 - WOC Customer Support Prototype
+# Track B Milestone 3 - AI-Enabled Customer Engagement Prototype
+
+Presentation Milestone 10 | Slide 10 (B6)
 
 ## Project Overview
 
